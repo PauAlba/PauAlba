@@ -1,8 +1,7 @@
-# Hola, soy Paulina 👋
+# Hola, soy Paulina 
 
 Estudiante de 8.º semestre de Ingeniería de Software y Sistemas Computacionales en la Universidad De La Salle Bajío (León, México). Me interesa la arquitectura de software, el backend y los datos, y también crear experiencias creativas con 3D, realidad virtual y videojuegos.
 
-Certificada como **AWS Certified Cloud Practitioner**. Busco una posición junior de backend o full-stack.
 
 ## Proyectos destacados
 
@@ -23,7 +22,7 @@ Certificada como **AWS Certified Cloud Practitioner**. Busco una posición junio
 **Datos:** PostgreSQL/PostGIS · MongoDB · Redis · Snowflake
 **Front y 3D:** React · Tailwind · Three.js · WebXR · A-Frame · Blender
 **Herramientas:** Docker · GitHub Actions · Git · AWS (fundamentos)
-
+Certificada como **AWS Certified Cloud Practitioner**. 
 ## Contacto
 
 [LinkedIn](https://www.linkedin.com/in/paulina-giovanna-orozco-de-alba-008457316) · paulinaorozcolsb@gmail.com
